@@ -1,0 +1,476 @@
+Funcionalidade: Acessar o site
+
+    Caso de Teste I
+    Acessando o site Swag Labs com sucesso
+
+        • Descrição
+            Acessar o site Swag Labs com usuário e senha corretos
+
+        • Pré-condições
+            Ter e-mail e senha cadastrados previamente
+
+        • Passos de execução (numerados)
+            1 - Abrir o navegador
+            2 - Pesquisar pelo site "www.saucedemo.com" na barra de pesquisa do navegador e apertar a tecla 'enter' do teclado para confirmar
+            3 - Após o site abrir, digitar o usuário no campo com o nome 'Username' e apertar a tecla 'TAB' do teclado para passar para o campo abaixo
+            4 - Digitar a senha do usuário no campo com o nome 'Password' e apertar 'enter' no teclado
+
+        • Dados de teste (valores de entrada)
+            Usuário: standard_user
+            Senha: secret_sauce
+
+        • Resultado Esperado
+            Usuário deve acessar a página de produtos do site com sucesso
+
+        • Pós-condições
+            Usuário deve permanecer na página de produtos do Swag Labs
+
+
+    Caso de Teste II
+    Acessando o site Swag Labs com sucesso usando outro login 
+
+        • Descrição
+            Deve acessar o site Swag Labs com um segundo usuário e senha corretos
+
+        • Pré-condições
+            Ter outro usuário previamente cadastrado e a mesma senha anterior
+
+        • Passos de execução (numerados)
+            1 - Abrir o navegador
+            2 - Pesquisar pelo site "www.saucedemo.com" na barra de pesquisa do navegador e apertar a tecla 'enter' do teclado para confirmar
+            3 - Após o site abrir, digitar o segundo usuário no campo 'Username' e apertar a tecla 'TAB' do teclado para passar para o campo abaixo
+            4 - Digitar a senha de usuário no campo 'Password' e apertar 'enter' no teclado
+
+        • Dados de teste (valores de entrada)
+            Segundo Usuário: problem_user
+            Senha: secret_sauce
+
+        • Resultado Esperado
+            Usuário deve acessar a página de produtos do site usando o segundo login
+
+        • Pós-condições
+            O usuário deve permanecer na página de produtos do Swag Labs
+            
+
+    Caso de Teste III
+    Acesso negado para login com usuário correto e senha incorreta
+
+        • Descrição
+            Não deve acessar o site ao usar usuário correto e senha incorreta
+
+        • Pré-condições
+            Estar na página de login do Swag Labs
+
+        • Passos de execução (numerados)
+            1 - Digitar o usuário correto no campo 'Username' 
+            2 - Digitar a senha incorreta no campo 'Password'
+            3 - Clicar no botão 'Login'
+
+        • Dados de teste (valores de entrada)
+            Usuário: standard_user
+            Senha: teste00
+
+        • Resultado Esperado
+            O acesso a página de produtos deve ser negado
+            A mensagem "Epic sadface: Username and password do not match any user in this service" deve aparecer
+
+        • Pós-condições
+            O usuário deve permanecer na página de login
+
+
+    Caso de Teste IV
+    Acesso negado para login com usuário incorreto e senha correta
+
+        • Descrição
+            Não deve acessar o site ao usar usuário incorreto e senha correta
+
+        • Pré-condições
+            Estar na página de login do Swag Labs
+
+        • Passos de execução (numerados)
+            1 - Digitar o usuário incorreto no campo 'Username' 
+            2 - Digitar a senha correta no campo 'Password'
+            3 - Clicar no botão 'Login'
+
+        • Dados de teste (valores de entrada)
+            Usuário: teste00
+            Senha: secret_sauce
+
+        • Resultado Esperado
+            O acesso a página de produtos deve ser negado e a mensagem "Epic sadface: Username and password do not match any user in this service" deve aparecer
+
+        • Pós-condições
+            O usuário deve permanecer na página de login
+
+
+Funcionalidade: Fluxo do carrinho de compras
+
+    Caso de Teste V
+    Adicionando um produto ao carrinho de compras
+
+        • Descrição
+            Deve adicionar um produto ao carrinho de compras
+
+        • Pré-condições
+            Estar logado no site
+            Estar na página de produtos
+
+        • Passos de execução (numerados)
+            1 - Escolher um produto para a compra
+            2 - Clicar no botão 'add to cart' do produto escolhido
+            3 - Clicar no ícone de carrinho de compras localizado no canto superior direito da página de produtos para visualizar o produto no carrinho
+
+
+        • Dados de teste (valores de entrada)
+            Produto escolhido: 
+                Sauce Labs Backpack
+            Quantidade: 1
+
+        • Resultado Esperado
+            Produto deve ser adicionado no carrinho do site; 
+            O contador dos produtos adicionados que estará com o número 1 deve aparecer no botão do carrinho de compras localizado no canto superior direito da tela  
+
+        • Pós-condições
+            O produto deve estar listado na página do carrinho de compras
+
+
+    Caso de Teste VI
+    Adicionando mais de um produto ao carrinho de compras
+
+        • Descrição
+            Deve adicionar dois ou mais produtos ao carrinho de compras
+
+        • Pré-condições
+            Estar logado no site
+            Estar na página de produtos do site
+
+        • Passos de execução (numerados)
+            1 - Escolher mais 2 produtos para a compra
+            2 - Clicar no botão 'add to cart' de cada produto escolhido
+            3 - Clicar no ícone de carrinho de compras localizado no canto superior direito da página de produtos
+
+        • Dados de teste (valores de entrada)
+            Produtos escolhidos: 
+                Sauce Labs Backpack
+                Sauce Labs Bike Light 
+                Sauce Labs Onesie
+            Quantidade: 3
+
+        • Resultado Esperado
+            Produtos devem ser adicionados ao carrinho do site; 
+            O contador de produtos adicionados deve aumentar para 3 
+
+        • Pós-condições
+            Os produtos devem estar listados na página do carrinho de compras
+
+
+    Caso de Teste VII
+    Removendo um produto do carrinho de compras
+
+        • Descrição
+            Deve remover um produto que está adicionado ao carrinho usando o botão 'remove' e garantir que ele não permaneça no carrinho
+
+        • Pré-condições
+            Estar logado no site
+            Estar na página de produtos
+            O produto estar no carrinho de compras
+
+        • Passos de execução (numerados)
+            1 - Localizar o primeiro produto adicionado no carrinho de compras
+            2 - Clicar no botão 'remove'
+
+        • Dados de teste (valores de entrada)
+            Produtos escolhido: Sauce Labs Backpack
+            Quantidade: 1
+
+        • Resultado Esperado
+            Produto deve ser removido do carrinho
+            O contador de produtos deve diminuir para 2
+
+        • Pós-condições
+            Apenas 2 produtos deverão estar no carrinho de compras
+
+
+    Caso de Teste VIII
+    Verificando que um produto continua no carrinho enquanto remove outro
+
+        • Descrição
+            Um produto deve permacener no carrinho sem alterações ao remover outro produto adicionado
+
+        • Pré-condições
+            Estar na página do carrinho de compras
+            Ter 2 produtos no carrinho de compras
+
+        • Passos de execução (numerados)
+            1 - Clicar no botão 'remove' do segundo produto adicionado ao carrinho
+            2 - Observar se o ultimo produto continua no carrinho de compras
+            
+            • Dados de teste (valores de entrada)
+            Produtos escolhidos: Sauce Labs Bike Light, Sauce Labs Onesie
+            Quantidade: 2
+
+        • Resultado Esperado
+            O primeiro produto deve ser removido do carrinho
+            O segundo produto deve permanecer no carrinho
+            O contador de produtos deve diminuir para 1
+
+        • Pós-condições
+            O botão 'remove' dos produtos removidos devem se transformar num botão "add to cart" na página de produtos podendo assim adicioná-los novamente
+            Na página do carrinho de compras deve conter apenas 1 produto
+
+
+Funcionalidade: Finalizar a compra
+
+    Caso de Teste IX
+    Preenchendo as informações necessárias e finalizando a compra com o carrinho cheio
+
+        • Descrição
+            Verifica se todos os campos para envio do produto estão preenchidos e finaliza a compra contendo produtos no carrinho
+
+        • Pré-condições
+            Estar logado no site
+            Ter um ou mais produtos no carrinho
+            Estar na página do carrinho de compras
+
+        • Passos de execução (numerados)
+            1 - Clicar no botão 'checkout' para ser redirecionado para a página de checkout
+            2 - Preencher o campo 'First Name'
+            3 - Preencher o campo 'Last Name'
+            4 - Preencher o campo 'ZIP/Postal Code'
+            5 - Clicar no botão 'Continue' localizado no canto inferior direito
+            6 - Conferir se todas as informações estão corretas
+            7 - Clicar no botão 'Finish' localizado no final da página no lado direito
+
+        • Dados de teste (valores de entrada)
+            Primeiro nome: teste
+            Sobrenome: teste2
+            ZIP: 0000
+
+        • Resultado Esperado
+            A compra do usuário deve ser finalizada com sucesso
+            Deve aparecer a mensagem "Thank you for your order!" no meio da tela de checkout complete
+            Deve aparecer o botão 'Back Home'
+
+        • Pós-condições
+            O usuário deve permancer na página de pedido de agradecimento
+
+
+    Caso de Teste X
+    Não preenchendo os campos obrigatórios e impedindo a finalização da compra
+
+        • Descrição
+            Não deve preencher os respectivos campos com as informações necessárias e a finalização da compra deve falhar
+
+        • Pré-condições
+            Estar logado no site
+            Ter um ou mais produtos no carrinho
+            Estar na página do carrinho de compras
+
+        • Passos de execução (numerados)
+            1 - Clicar no botão "Checkout" para ser redirecionado para a página de checkout
+            2 - Não preencher o campo "First Name"
+            3 - Não preencher o campo "Last Name"
+            4 - Não preencher o campo "ZIP/Postal Code"
+            5 - Clicar no botão "Continue" localizado no canto inferior direito
+
+        • Dados de teste (valores de entrada)
+            Primeiro nome: campo vazio
+            Sobrenome: campo vazio
+            ZIP: campo vazio
+
+        • Resultado Esperado
+            Deve aparecer a mensagem "Error: First Name is required" abaixo dos campos de informações do usuário
+
+        • Pós-condições
+            O usuário deve permanecer na página de checkout
+
+
+    Caso de Teste XI
+    Preenchendo as informações necessárias e finalizando a compra com o carrinho vazio
+
+        • Descrição
+            Verifica se todos os campos para envio do produto estão preenchidos e finaliza a compra mesmo sem haver produtos no carrinho
+
+        • Pré-condições
+            Estar logado no site
+            Não conter produtos no carrinho
+            Estar na página do carrinho de compras
+
+        • Passos de execução (numerados)
+            1 - Clicar no botão "Checkout" para ser redirecionado para a página de checkout
+            2 - Preencher o campo "First Name"
+            3 - Preencher o campo "Last Name"
+            4 - Preencher o campo "ZIP/Postal Code"
+            5 - Clicar no botão "Continue" localizado no canto inferior direito
+            6 - Conferir se não há produtos listados na tela de overview
+            7 - Conferir se o subtotal exibido é igual a "$0.00", caso exista
+            8 - Clicar no botão "Finish" localizado no final da página no lado direito
+
+        • Dados de teste (valores de entrada)
+            Primeiro nome: teste
+            Sobrenome: teste
+            ZIP: teste
+
+        • Resultado Esperado
+            A tela de overview não deve apresentar produtos listados
+            A compra do usuário deve ser finalizada com sucesso
+            Deve aparecer a mensagem "Thank you for your order!" no meio da tela "Checkout: Complete!"
+            Deve aparecer o botão "Back Home"
+            
+        • Pós-condições
+            O usuário deve permanecer na página de pedido de agradecimento
+        
+
+    Caso de Teste XII
+    Não preenchendo os campos obrigatórios e impedindo a finalização da compra com o carrinho vazio
+
+        • Descrição
+            Não deve preencher os respectivos campos com as informações necessárias e a finalização da compra deve falhar 
+
+        • Pré-condições
+            Estar logado no site
+            Não conter produtos no carrinho
+            Estar na página do carrinho de compras
+
+        • Passos de execução (numerados)
+            1 - Clicar no botão "Checkout" para ser redirecionado para a página de checkout
+            2 - Não preencher o campo "First Name"
+            3 - Não preencher o campo "Last Name"
+            4 - Não preencher o campo "ZIP/Postal Code"
+            5 - Clicar no botão "Continue" localizado no canto inferior direito
+
+        • Dados de teste (valores de entrada)
+            Primeiro nome: campo vazio
+            Sobrenome: campo vazio
+            ZIP: campo vazio
+
+        • Resultado Esperado
+            Deve aparecer um "X" no campo de informação do usuário vazio
+            Deve aparecer a mensagem "Error: First Name is required" abaixo dos campos de informações do usuário
+
+        • Pós-condições
+            O usuário deve permanecer na página de checkout
+
+
+Funcionalidade: Desconectar da conta de usuário
+
+    Caso de Teste XIII
+    Desconectando da conta do Swag Labs pela função logout
+
+        • Descrição  
+            Verifica se o usuário consegue desconectar da sua conta utilizando a função logout
+
+        • Pré-condições  
+            Estar logado no site
+
+        • Passos de execução (numerados)  
+            1 - Clicar no menu hamburguer localizado no canto superior esquerdo  
+            2 - Clicar na opção "Logout"  
+            3 - Conferir se o usuário foi redirecionado para a página de login  
+
+        • Dados de teste (valores de entrada)  
+            Login: standard_user  
+            Senha: secret_sauce  
+
+        • Resultado Esperado  
+            O usuário deve ser desconectado da sua conta  
+            O usuário deve ser redirecionado para a página de login do Swag Labs  
+            Deve aparecer o botão "Login"  
+            Os campos "Username" e "Password" devem estar visíveis  
+
+        • Pós-condições  
+            O usuário deve permanecer desconectado do site  
+
+
+    Caso de Teste XIV
+    Tentando acessar uma página interna após desconectar da conta pela função logout
+
+        • Descrição  
+            Verifica se o usuário não consegue acessar páginas internas após desconectar da conta utilizando a função logout
+
+        • Pré-condições  
+            Ter realizado logout da conta  
+
+        • Passos de execução (numerados)  
+            1 - Digitar a URL da página de produtos na barra de endereço do navegador  
+            2 - Tentar acessar a página interna novamente  
+
+        • Dados de teste (valores de entrada)  
+            URL: www.saucedemo.com/inventory.html 
+
+        • Resultado Esperado  
+            O usuário não deve conseguir acessar a página de produtos 
+            O usuário deve ser redirecionado para a página de login  
+            Os campos "Username" e "Password" devem estar visíveis  
+            A mensagem "Epic sadface: You can only access '/inventory.html' when you are logged in." deve aparecer acima do botão de login
+
+        • Pós-condições  
+            O usuário deve permanecer desconectado do site  
+        
+
+Funcionalidade: Manter sessão ativa do usuário
+
+    Caso de Teste XV
+    Mantendo a sessão ativa após fechar a aba do navegador e acessar uma página interna
+
+        • Descrição  
+            Verifica se a sessão do usuário continua ativa após fechar a aba do navegador e acessar diretamente uma página interna do site
+
+        • Pré-condições  
+            Estar logado no site  
+            Estar na página de produtos  
+
+        • Passos de execução (numerados)  
+            1 - Fechar a aba do Swag Labs pelo botão "X" da aba do navegador  
+            2 - Abrir uma nova aba no navegador  
+            3 - Digitar a URL da página de produtos na barra de pesquisa 
+            4 - Pressionar "Enter"  
+
+        • Dados de teste (valores de entrada)  
+            Login: standard_user  
+            Senha: secret_sauce  
+            URL: https://www.saucedemo.com/inventory.html  
+
+        • Resultado Esperado  
+            O usuário deve conseguir acessar a página de produtos  
+            O usuário não deve ser redirecionado para a página de login  
+            Os produtos devem estar visíveis na tela  
+            A sessão do usuário deve continuar ativa  
+
+        • Pós-condições  
+            O usuário deve permanecer conectado no site  
+
+
+    Caso de Teste XVI
+    Fechando a aba do navegador e acessando novamente o site pela página inicial
+
+        • Descrição  
+            Verifica se o usuário é redirecionado para a página de login ao fechar a aba do navegador, abrir o site novamente e tentar acessar uma página interna
+
+        • Pré-condições  
+            Estar logado no site  
+            Estar na página de produtos  
+
+        • Passos de execução (numerados)  
+            1 - Fechar a aba do Swag Labs pelo botão "X" da aba do navegador  
+            2 - Abrir uma nova aba no navegador  
+            3 - Digitar "Swag Labs" na barra de pesquisa do navegador  
+            4 - Abrir o site novamente  
+            5 - Digitar a URL da página do carrinho de compras na barra de pesquisa 
+            6 - Pressionar "Enter"  
+
+        • Dados de teste (valores de entrada)  
+            Login: standard_user  
+            Senha: secret_sauce  
+            URL: https://www.saucedemo.com/cart.html  
+
+        • Resultado Esperado  
+            O usuário deve ser redirecionado para a página de login  
+            O usuário não deve conseguir acessar a página do carrinho  
+            Os campos "Username" e "Password" devem estar visíveis
+            A mensagem "Epic sadface: You can only access '/cart.html' when you are logged in." deve aparecer acima do botão login  
+            A sessão do usuário não deve continuar ativa  
+
+        • Pós-condições  
+            O usuário deve permanecer desconectado do site
+

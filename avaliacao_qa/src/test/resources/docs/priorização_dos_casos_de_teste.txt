@@ -1,0 +1,48 @@
+Caso de Teste I
+    Alta prioridade. Este teste valida o login no site com credenciais corretas. Se falhar, não será possível acessar o site e, consequentemente, não será possível executar nenhuma outra funcionalidade.
+
+Caso de Teste II
+    Alta prioridade. Esse teste valida se o login feito por outro usuário é possível. Se falhar, isso indica que nem todos os usuários conseguem acessar o site.
+
+Caso de Teste III
+    Alta prioridade. Esse teste valida se o site bloqueia acessos feitos com usuário correto mas senha incorreta. Se falhar, indica que o site está permitindo acessos indevidos e que a segurança muito possivelmente está comprometida.
+
+Caso de Teste IV
+    Alta prioridade. Bem parecido com o teste anterior. Esse teste valida se o site bloqueia acessos feitos com usuário incorreto mas senha correta. Se falhar, indica que o site está permitindo acessos indevidos e que a segurança muito possivelmente está comprometida.
+
+Caso de Teste V
+    Alta prioridade. Este teste valida a adição de um produto no carrinho de compras. Se esse teste falhar, não será possível completar a compra do produto no site.
+
+Caso de Teste VI
+    Alta prioridade. Esse teste valida a adição de mais de um produto no carrinho de compras. Se esse teste falhar, indica que o site não está suportando vários produtos dentro do carrinho, o que impede a compra de múltiplos produtos.
+ 
+Caso de Teste VII
+    Alta prioridade. Este teste valida a remoção de um produto do carrinho de compras. Se esse teste falhar, o usuário não conseguirá remover itens indesejados do carrinho, o que pode prejudicar a experiência de compra e impedir que ele finalize o pedido apenas com os produtos desejados.
+
+Caso de Teste VIII
+    Média prioridade. Este teste valida a permanência de um produto no carrinho quando outro produto é removido. Se esse teste falhar, o usuário estará removendo produtos que desejava manter no carrinho. Apesar disso afetar a experiência de uso do site, não impede completamente o fluxo de compra, pois o usuário ainda pode adicionar novamente os produtos desejados.
+
+Caso de Teste IX
+    Alta prioridade. Esse teste valida a finalização das compras quando as informações para envio são preenchidas corretamente. Se esse teste falhar, o usuário não conseguirá finalizar sua compra, prejudicando totalmente o fluxo de compra.
+
+Caso de Teste X
+    Alta prioridade. Este teste valida se o site impede a finalização de uma compra caso as informações de envio não sejam preenchidas. Se esse teste falhar, indica que o site está permitindo a finalização de compras sem os dados necessários para entrega, comprometendo diretamente o fluxo de compra e impedindo que o usuário receba seus produtos.
+
+Caso de Teste XI
+    Média prioridade. Esse teste valida se o site permite finalizar a compra mesmo com o carrinho vazio. Se esse teste falhar, o usuário não conseguirá concluir esse fluxo alternativo. Apesar disso, isso não compromete o fluxo principal de compra e nenhuma cobrança será feita, já que não há produtos no carrinho.
+
+Caso de Teste XII
+    Média prioridade. Esse teste valida se o site impede a finalização de uma compra com o carrinho vazio e sem preencher os campos obrigatórios. Se esse teste falhar, o usuário poderá prosseguir sem informar os dados necessários. Apesar disso, como não há produtos no carrinho, nenhuma cobrança será feita.
+
+Caso de Teste XIII
+    Alta prioridade. Esse teste valida se o site desconecta corretamente o usuário ao usar a função de logout do próprio site. Se esse teste falhar, o usuário não conseguirá sair da conta apropriadamente, comprometendo a segurança da conta do usuário.
+
+Caso de Teste XIV
+    Alta prioridade. Este teste valida se o site bloqueia o acesso a uma página interna, como o carrinho de compras, depois de o usuário ter feito logout. Se esse teste falhar, poderá comprometer a segurança da conta do usuário, permitindo que outras pessoas façam compras em seu nome mesmo após ele ter se desconectado corretamente.
+
+Caso de Teste XV
+    Baixa prioridade. Esse teste valida se a sessão do usuário continua ativa após fechar a aba do navegador e acessar novamente uma página interna do site. Se esse teste falhar, o usuário ainda conseguirá acessar o site normalmente fazendo login novamente. Apesar disso afetar a experiência de uso, não compromete o funcionamento principal do sistema.
+
+Caso de Teste XVI
+    Baixa prioridade. Esse teste valida se o usuário é redirecionado para a página de login ao fechar a aba do navegador, abrir o site novamente e tentar acessar uma página interna. Se esse teste falhar, o usuário ainda poderá acessar o site normalmente realizando login novamente. Apesar disso afetar a experiência de uso e o controle de sessão, não compromete o funcionamento principal do sistema.
+
