@@ -42,10 +42,12 @@ public abstract class BaseTest {
      * Método para finalizar o driver do navegador depois de qualquer classe de
      * teste.
      */
+
     @AfterClass
     public static void finalizar() {
         if (driver != null) {
             driver.quit();
         }
     }
+
 }
