@@ -6,9 +6,6 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
-import java.util.HashMap;
-import java.util.Map;
-
 /**
  * Classe base que serve de herança para todas as classes de teste.
  */
@@ -30,23 +27,11 @@ public abstract class BaseTest {
     public static void iniciar() {
         System.setProperty("webdriver.chrome.driver", CAMINHO_DRIVER);
 
-        // 1. Criar as opções do Chrome
+        // Cria as opções e adiciona o modo anônimo e bloqueio de pop-up
         ChromeOptions options = new ChromeOptions();
-
-        // 2. Desativar o preenchimento automático e o gerenciador de senhas do Google
-        Map<String, Object> prefs = new HashMap<String, Object>();
-        prefs.put("credentials_enable_service", false);
-        prefs.put("profile.password_manager_enabled", false);
-        options.setExperimentalOption("prefs", prefs);
-
-        // 3. Adicionar argumentos para evitar outros pop-ups de automação
+        options.addArguments("--incognito");
         options.addArguments("--disable-save-password-bubble");
-        options.addArguments("--disable-notifications");
 
-        // Remove a barra "O Chrome está sendo controlado por um software de teste"
-        options.setExperimentalOption("excludeSwitches", new String[] { "enable-automation" });
-
-        // 4. Iniciar o driver passando as opções configuradas
         driver = new ChromeDriver(options);
 
         driver.manage().window().maximize();
