@@ -46,7 +46,7 @@ public class LoginPO extends BasePO {
     /**
      * Método que tenta executar a ação de logar no sistema.
      * 
-     * @param usuario E-mail para tentativa de login.
+     * @param usuario Usuário para tentativa de login.
      * @param senha   Senha para tentativa de login.
      */
     public void executarAcaoDeLogar(String usuario, String senha) {
